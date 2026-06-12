@@ -1,0 +1,301 @@
+# For most projects, this workflow file will not need changing; you simply need
+# to commit it to your repository.
+#
+# You may wish to alter this file to override the set of languages analyzed,
+# or to provide custom queries or build logic.
+#
+# ******** NOTE ********
+# We have attempted to detect the languages in your repository. Please check
+# the `language` matrix defined below to confirm you have the correct set of
+# supported CodeQL languages.
+#
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YOUNG VISION WEB</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f7f9fc;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(135deg,#0f172a,#2563eb);
+    color:white;
+    padding:20px 8%;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+.hero{
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:22px;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    background:white;
+    color:#2563eb;
+    text-decoration:none;
+    padding:15px 30px;
+    border-radius:50px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+section{
+    padding:80px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:50px;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+    text-align:center;
+}
+
+.card h3{
+    margin-bottom:15px;
+}
+
+.pricing{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.price-box{
+    background:white;
+    padding:35px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.price{
+    font-size:45px;
+    color:#2563eb;
+    font-weight:bold;
+    margin:20px 0;
+}
+
+.about{
+    text-align:center;
+    max-width:900px;
+    margin:auto;
+    font-size:18px;
+    line-height:1.8;
+}
+
+.contact{
+    max-width:700px;
+    margin:auto;
+}
+
+input, textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    border:none;
+    background:#2563eb;
+    color:white;
+    font-size:18px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+.highlight{
+    color:#60a5fa;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<nav>
+<div class="logo">YOUNG VISION WEB</div>
+</nav>
+
+<div class="hero">
+<h1>YOUNG VISION WEB</h1>
+<p>Professional Websites for Businesses, Brands & Entrepreneurs</p>
+<h2>Starting at <span class="highlight">$199.99+</span></h2>
+<br>
+<a href="#contact" class="btn">Get Started Today</a>
+</div>
+
+</header>
+
+<section>
+<h2 class="section-title">Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Business Websites</h3>
+<p>Professional websites that build trust and attract customers.</p>
+</div>
+
+<div class="card">
+<h3>E-Commerce Stores</h3>
+<p>Sell products online with a modern shopping experience.</p>
+</div>
+
+<div class="card">
+<h3>Portfolio Websites</h3>
+<p>Showcase your work and stand out from the competition.</p>
+</div>
+
+<div class="card">
+<h3>Website Maintenance</h3>
+<p>Updates, support, and improvements whenever you need them.</p>
+</div>
+
+</div>
+</section>
+
+<section style="background:white;">
+<h2 class="section-title">Pricing</h2>
+
+<div class="pricing">
+
+<div class="price-box">
+<h3>Starter Package</h3>
+<div class="price">$199.99+</div>
+<p>1-3 Pages</p>
+<p>Mobile Friendly</p>
+<p>Contact Form</p>
+<p>Professional Design</p>
+</div>
+
+<div class="price-box">
+<h3>Business Package</h3>
+<div class="price">$349.99+</div>
+<p>Up to 7 Pages</p>
+<p>SEO Setup</p>
+<p>Custom Design</p>
+<p>Fast Loading</p>
+</div>
+
+<div class="price-box">
+<h3>E-Commerce</h3>
+<div class="price">$599.99+</div>
+<p>Online Store</p>
+<p>Payment Integration</p>
+<p>Product Listings</p>
+<p>Customer Support</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2 class="section-title">About Us</h2>
+
+<div class="about">
+<p>
+At <strong>YOUNG VISION WEB</strong>, we believe every business deserves a
+professional online presence without spending thousands of dollars.
+Our mission is to create modern, fast, and beautiful websites that help
+our clients grow their businesses and reach new customers.
+</p>
+</div>
+</section>
+
+<section id="contact" style="background:white;">
+<h2 class="section-title">Contact Us</h2>
+
+<div class="contact">
+<form>
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Email Address" required>
+<textarea rows="6" placeholder="Tell us about your project"></textarea>
+<button type="submit">Send Message</button>
+</form>
+</div>
+
+</section>
+
+<footer>
+<h3>YOUNG VISION WEB</h3>
+<p>Young Minds. Bold Designs. Endless Possibilities.</p>
+<p>Starting at $199.99+</p>
+</footer>
+
+</body>
+</html><footer>
+<h3>YOUNG VISION WEB</h3>
+<p>Young Minds. Bold Designs. Endless Possibilities.</p>
+<p>Website Packages Starting at $199.99+</p>
+
+<br>
+
+<p>Email: emilyruiz0823o@gmail.com</p>
+<p>Email: Pintadoalexandro07@gmail.com</p>
+
+<p>Phone: (561) 980-4182</p>
+<p>Phone: (786) 833-4690</p>
+
+</footer>
